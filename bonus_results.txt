@@ -1,0 +1,24 @@
+Employee bonus rate: 10.00%
+
+Employee Bonus
+
+Employee: Carlos Ramirez
+Salary: $75,000.00
+Employee bonus: $7,500.00
+
+Employee: David Garcia
+Salary: $65,000.00
+Employee bonus: $6,500.00
+
+Manager Long Term Bonus
+
+Manager: Juan Lopez
+Salary: $90,000.00
+Long term bonus: $36,000.00
+
+Manager: Andres Rodriguez
+Salary: $85,000.00
+Long term bonus: $34,000.00
+
+--------------------------------
+
